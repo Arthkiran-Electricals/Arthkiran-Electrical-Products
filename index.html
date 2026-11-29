@@ -1,14 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Cache revalidation hints -->
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
 
     <title>Arthkiran Electrical Products</title>
 
@@ -28,16 +24,8 @@
         rel="stylesheet"
     >
 
-    <!-- Automatic cache-busting for CSS -->
-    <script>
-        const arthkiranAssetVersion = Date.now();
-
-        document.write(
-            '<link rel="stylesheet" href="style.css?v=' +
-            arthkiranAssetVersion +
-            '">'
-        );
-    </script>
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
@@ -324,6 +312,7 @@
 
     </header>
 
+
     <!-- MAIN CONTENT -->
     <main>
 
@@ -354,13 +343,7 @@
 
                 <div class="hero-actions">
                     <a href="#products" class="btn-main">View Products</a>
-
-                    <a
-                        href="Corporate/Contact us/Contact.html"
-                        class="btn-secondary"
-                    >
-                        Contact Us
-                    </a>
+                    <a href="Corporate/Contact us/Contact.html" class="btn-secondary">Contact Us</a>
                 </div>
 
             </div>
@@ -372,7 +355,8 @@
 
         </section>
 
-        <!-- WHY CHOOSE US -->
+
+        <!-- WHY CHOOSE US: BENEFITS LEFT, ONE IMAGE RIGHT -->
         <section class="why-choose-section" id="why-choose-us">
 
             <div class="section-container">
@@ -432,95 +416,35 @@
 
         </section>
 
-        <!-- EXPLORE OUR FANS -->
+
+        <!-- FAN PRODUCTS -->
         <section class="product-section" id="products">
 
             <div class="section-container">
 
                 <div class="section-heading">
 
-                    <span class="section-kicker">
-                        OUR COLLECTION
-                    </span>
+                    <span class="section-kicker">OUR COLLECTION</span>
 
                     <h2>Explore Our Fans</h2>
 
                     <p>
-                        Discover our range of ventilation, exhaust and
-                        personal fan solutions.
+                        Discover our range of ventilation, exhaust and personal fan solutions.
                     </p>
 
                 </div>
 
+
                 <div class="product-grid">
 
-                    <!-- 1. PLASTIC VENTILATOR GRILL FANS -->
-                    <article class="product-card">
 
-                        <div class="product-gallery" data-slideshow>
-
-                            <img
-                                src="Images/AKA1.png"
-                                alt="Plastic Ventilator Grill Fans"
-                                class="active"
-                                loading="lazy"
-                            >
-
-                            <img
-                                src="Images/AKA2.png"
-                                alt="Plastic Ventilator Grill Fans alternate view"
-                                loading="lazy"
-                            >
-
-                        </div>
-
-                        <div class="product-card-content">
-
-                            <span class="product-category">
-                                VENTILATION FANS
-                            </span>
-
-                            <h3>Plastic Ventilator (Grill) Fans</h3>
-
-                            <div class="product-sizes">
-
-                                <span class="size-heading">
-                                    Available Models &amp; Sizes
-                                </span>
-
-                                <div class="size-list">
-                                    <span>VAYU-AK-A150 — 150 mm</span>
-                                    <span>VAYU-AK-A200 — 200 mm</span>
-                                    <span>VAYU-AK-A250 — 250 mm</span>
-                                    <span>VAYU-AK-A300 — 300 mm</span>
-                                </div>
-
-                            </div>
-
-                            <div class="product-card-action">
-
-                                <a
-                                    class="product-enquiry"
-                                    href="https://wa.me/919277199649?text=Hello%20Arthkiran%2C%20I%20am%20interested%20in%20Plastic%20Ventilator%20Grill%20Fans."
-                                    target="_blank"
-                                    rel="noopener"
-                                >
-                                    Send Enquiry
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                    <!-- 2. PLASTIC VENTILATOR FANS -->
+                    <!-- 1. PLASTIC VENTILATOR FANS - VAYU SERIES -->
                     <article class="product-card">
 
                         <div class="product-gallery single-image">
 
                             <img
-                                src="Images/AKB1.png"
+                                src="Images/AKP.jpeg"
                                 alt="Plastic Ventilator Fans"
                                 class="active"
                                 loading="lazy"
@@ -543,9 +467,11 @@
                                 </span>
 
                                 <div class="size-list">
+
                                     <span>VAYU-AK-B150 — 150 mm</span>
                                     <span>VAYU-AK-B200 — 200 mm</span>
                                     <span>VAYU-AK-B250 — 250 mm</span>
+
                                 </div>
 
                             </div>
@@ -567,20 +493,141 @@
 
                     </article>
 
-                    <!-- 3. PERSONAL FANS -->
+
+                    <!-- 2. NEW CATEGORY: BLDC PLASTIC VENTILATOR FANS -->
+                    <article class="product-card">
+
+                        <div class="product-gallery single-image">
+
+                            <!-- IMAGE LOCATION: Reusing the Plastic Ventilator Fans image -->
+                            <img
+                                src="Images/AKP.jpeg"
+                                alt="BLDC Plastic Ventilator Fans"
+                                class="active"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="product-card-content">
+
+                            <span class="product-category">
+                                BLDC VENTILATION FANS
+                            </span>
+
+                            <h3>BLDC Plastic Ventilator Fans</h3>
+
+                            <div class="product-sizes">
+
+                                <span class="size-heading">
+                                    Available Models &amp; Sizes
+                                </span>
+
+                                <div class="size-list">
+
+                                    <span>BLDC-AK-B150 — 150 mm</span>
+                                    <span>BLDC-AK-B200 — 200 mm</span>
+                                    <span>BLDC-AK-B250 — 250 mm</span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-card-action">
+
+                                <a
+                                    class="product-enquiry"
+                                    href="https://wa.me/919277199649?text=Hello%20Arthkiran%2C%20I%20am%20interested%20in%20BLDC%20Plastic%20Ventilator%20Fans."
+                                    target="_blank"
+                                    rel="noopener"
+                                >
+                                    Send Enquiry
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 3. PLASTIC VENTILATOR GRILL FANS -->
                     <article class="product-card">
 
                         <div class="product-gallery" data-slideshow>
 
                             <img
-                                src="Images/AKE1.png"
+                                src="Images/AKA1.png"
+                                alt="Plastic Ventilator Grill Fans"
+                                class="active"
+                                loading="lazy"
+                            >
+
+                            <img
+                                src="Images/AKA1.png"
+                                alt="Plastic Ventilator Grill Fans alternate view"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="product-card-content">
+
+                            <span class="product-category">
+                                VENTILATION FANS
+                            </span>
+
+                            <h3>Plastic Ventilator (Grill) Fans</h3>
+
+                            <div class="product-sizes">
+
+                                <span class="size-heading">
+                                    Available Models &amp; Sizes
+                                </span>
+
+                                <div class="size-list">
+
+                                    <span>VAYU-AK-A150 — 150 mm</span>
+                                    <span>VAYU-AK-A200 — 200 mm</span>
+                                    <span>VAYU-AK-A250 — 250 mm</span>
+                                    <span>VAYU-AK-A300 — 300 mm</span>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-card-action">
+
+                                <a
+                                    class="product-enquiry"
+                                    href="https://wa.me/919277199649?text=Hello%20Arthkiran%2C%20I%20am%20interested%20in%20Plastic%20Ventilator%20Grill%20Fans."
+                                    target="_blank"
+                                    rel="noopener"
+                                >
+                                    Send Enquiry
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 4. PERSONAL FANS -->
+                    <article class="product-card">
+
+                        <div class="product-gallery" data-slideshow>
+
+                            <img
+                                src="Images/AKE2.jpeg"
                                 alt="Personal Fans"
                                 class="active"
                                 loading="lazy"
                             >
 
                             <img
-                                src="Images/AKE2.png"
+                                src="Images/AKE2.jpeg"
                                 alt="Personal Fans alternate view"
                                 loading="lazy"
                             >
@@ -602,7 +649,9 @@
                                 </span>
 
                                 <div class="size-list">
+
                                     <span>VAYU-AK-E — 230 mm</span>
+
                                 </div>
 
                             </div>
@@ -624,20 +673,21 @@
 
                     </article>
 
-                    <!-- 4. CABIN FANS -->
+
+                    <!-- 5. CABIN FANS -->
                     <article class="product-card">
 
                         <div class="product-gallery" data-slideshow>
 
                             <img
-                                src="Images/AKF1.png"
+                                src="Images/AKF.jpeg"
                                 alt="Cabin Fans"
                                 class="active"
                                 loading="lazy"
                             >
 
                             <img
-                                src="Images/AKF2.png"
+                                src="Images/AKF.jpeg"
                                 alt="Cabin Fans alternate view"
                                 loading="lazy"
                             >
@@ -659,7 +709,9 @@
                                 </span>
 
                                 <div class="size-list">
+
                                     <span>VAYU-AK-F — 300 mm</span>
+
                                 </div>
 
                             </div>
@@ -681,20 +733,21 @@
 
                     </article>
 
-                    <!-- 5. AXIAL FLOW TYPE 1 FANS -->
+
+                    <!-- 6. AXIAL FLOW TYPE 1 FANS -->
                     <article class="product-card">
 
                         <div class="product-gallery" data-slideshow>
 
                             <img
-                                src="Images/AKG1.png"
+                                src="Images/AKG1.jpeg"
                                 alt="Axial Flow Type 1 Fans"
                                 class="active"
                                 loading="lazy"
                             >
 
                             <img
-                                src="Images/AKG2.png"
+                                src="Images/AKG1.jpeg"
                                 alt="Axial Flow Type 1 Fans alternate view"
                                 loading="lazy"
                             >
@@ -716,9 +769,11 @@
                                 </span>
 
                                 <div class="size-list">
+
                                     <span>VAYU-AK-G100 — 100 mm</span>
                                     <span>VAYU-AK-G150 — 150 mm</span>
                                     <span>VAYU-AK-G200 — 200 mm</span>
+
                                 </div>
 
                             </div>
@@ -740,7 +795,8 @@
 
                     </article>
 
-                    <!-- 6. AXIAL FLOW TYPE 2 FANS -->
+
+                    <!-- 7. AXIAL FLOW TYPE 2 FANS -->
                     <article class="product-card">
 
                         <div class="product-gallery" data-slideshow>
@@ -753,7 +809,7 @@
                             >
 
                             <img
-                                src="Images/AKJ2.png"
+                                src="Images/AKJ1.png"
                                 alt="Axial Flow Type 2 Fans alternate view"
                                 loading="lazy"
                             >
@@ -775,8 +831,10 @@
                                 </span>
 
                                 <div class="size-list">
+
                                     <span>VAYU-AK-J100 — 100 mm</span>
                                     <span>VAYU-AK-J150 — 150 mm</span>
+
                                 </div>
 
                             </div>
@@ -798,20 +856,21 @@
 
                     </article>
 
-                    <!-- 7. LD EXHAUST SHADED POLE FANS -->
+
+                    <!-- 8. LD EXHAUST SHADED POLE FANS -->
                     <article class="product-card">
 
                         <div class="product-gallery" data-slideshow>
 
                             <img
-                                src="Images/AKN1.png"
+                                src="Images/AKN.jpeg"
                                 alt="LD Exhaust Shaded Pole Fans"
                                 class="active"
                                 loading="lazy"
                             >
 
                             <img
-                                src="Images/AKN2.png"
+                                src="Images/AKN.jpeg"
                                 alt="LD Exhaust Shaded Pole Fans alternate view"
                                 loading="lazy"
                             >
@@ -833,8 +892,10 @@
                                 </span>
 
                                 <div class="size-list">
+
                                     <span>VAYU-AK-N230 — 230 mm</span>
                                     <span>VAYU-AK-N300 — 300 mm</span>
+
                                 </div>
 
                             </div>
@@ -856,20 +917,21 @@
 
                     </article>
 
-                    <!-- 8. HD EXHAUST FANS -->
+
+                    <!-- 9. HD EXHAUST FANS -->
                     <article class="product-card">
 
                         <div class="product-gallery" data-slideshow>
 
                             <img
-                                src="Images/AKL1.png"
+                                src="Images/AKL.jpg"
                                 alt="HD Exhaust Fans"
                                 class="active"
                                 loading="lazy"
                             >
 
                             <img
-                                src="Images/AKL2.png"
+                                src="Images/AKL.jpg"
                                 alt="HD Exhaust Fans alternate view"
                                 loading="lazy"
                             >
@@ -891,8 +953,10 @@
                                 </span>
 
                                 <div class="size-list">
+
                                     <span>VAYU-AK-L300 — 300 mm</span>
                                     <span>VAYU-AK-L230 — 230 mm</span>
+
                                 </div>
 
                             </div>
@@ -914,11 +978,13 @@
 
                     </article>
 
+
                 </div>
 
             </div>
 
         </section>
+
 
         <!-- VIDEO -->
         <section class="media-section">
@@ -971,6 +1037,7 @@
 
         </section>
 
+
         <!-- CONTACT US BANNER -->
         <section class="cta2 contact-banner">
 
@@ -1015,6 +1082,7 @@
 
     </main>
 
+
     <!-- FOOTER -->
     <footer class="footer">
 
@@ -1045,6 +1113,7 @@
 
             </div>
 
+
             <!-- Registered Office -->
             <div class="footer-col">
 
@@ -1062,6 +1131,7 @@
 
             </div>
 
+
             <!-- Contact -->
             <div class="footer-col footer-contact">
 
@@ -1076,6 +1146,7 @@
                 </a>
 
             </div>
+
 
             <!-- Quick Links -->
             <div class="footer-col footer-links">
@@ -1101,6 +1172,7 @@
             </div>
 
         </div>
+
 
         <!-- Footer Navigation -->
         <div class="footer-bottom">
@@ -1142,16 +1214,10 @@
 
     </footer>
 
-    <!-- Automatic cache-busting for JavaScript -->
-    <script>
-        document.write(
-            '<script src="script.js?v=' +
-            arthkiranAssetVersion +
-            '"><\/script>'
-        );
-    </script>
 
-    <!-- Existing product slideshow and copyright year script -->
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
     <script>
 
     document.addEventListener("DOMContentLoaded", function () {
@@ -1183,6 +1249,7 @@
             }, 7000);
 
         });
+
 
         const year = document.getElementById("currentYear");
 
