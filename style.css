@@ -3789,16 +3789,54 @@ button:focus-visible {
     .hero-navigation a { padding-inline: 5px; font-size: 10px; }
     .hero-navigation .hero-dealer-link { padding-inline: 7px; }
 }
+/* RESPONSIVE HERO BANNER FIX */
+
 .hero-modern {
-    background-image: url("Images/Hero-banner.svg");
-    background-size: cover;
-    background-position: center;
+    position: relative;
+    height: clamp(560px, 43vw, 700px);
+    min-height: 0;
+    overflow: hidden;
+    background: none !important;
+}
+
+.hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-background img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-overlay {
+    z-index: 1;
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-navigation {
+    z-index: 5;
 }
 
 @media (max-width: 700px) {
     .hero-modern {
-        background-image: url("Images/Hero.svg");
-        background-position: center;
-        min-height: 100vh;
+        height: 100svh;
+        min-height: 650px;
+    }
+
+    .hero-background img {
+        object-position: center center;
     }
 }
+
