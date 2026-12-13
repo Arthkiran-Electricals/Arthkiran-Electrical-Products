@@ -41,44 +41,63 @@
     <main>
 
         <!-- HERO BANNER -->
-        <section class="hero-modern" id="home">
+       
+<section class="hero-modern" id="home">
 
-            <nav class="hero-navigation" aria-label="Main navigation">
-                <a href="index.html">Home</a>
-                <a href="Corporate/About us/About.html">Company</a>
-                <a class="hero-dealer-link" href="dealer/dealer.html">Become a Dealer</a>
-                <a href="Corporate/Contact us/Contact.html">Contact Us</a>
-            </nav>
+    <!-- RESPONSIVE HERO BACKGROUND -->
+    <picture class="hero-background" style="position:absolute; inset:0; width:100%; height:100%; z-index:0;">
+        <!-- Mobile banner -->
+        <source
+            media="(max-width: 768px)"
+            srcset="Images/Hero.svg"
+        >
 
-            <div class="hero-overlay"></div>
+        <!-- Desktop banner -->
+        <img
+            src="Images/Hero-banner.svg"
+            alt="Arthkiran Electrical Products"
+            fetchpriority="high"
+            style="display:block; width:100%; height:100%; object-fit:cover; object-position:center;"
+        >
+    </picture>
 
-            <div class="hero-inner">
+    <nav class="hero-navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="Corporate/About us/About.html">Company</a>
+        <a class="hero-dealer-link" href="dealer/dealer.html">Become a Dealer</a>
+        <a href="Corporate/Contact us/Contact.html">Contact Us</a>
+    </nav>
 
-                <div class="hero-brand-lockup">
-                    <div class="hero-brand">
-                        <img
-                            src="Images/Logo.svg"
-                            alt="Arthkiran Electrical Products logo"
-                        >
-                    </div>
+    <div class="hero-overlay"></div>
 
-                    <div class="hero-brand-copy">
-                        <h1>ARTHKIRAN<sup>™</sup></h1>
-                        <p class="hero-product-name">Electrical Products</p>
-                        <p class="hero-tagline">Glow with Growth</p>
-                    </div>
-                </div>
+    <div class="hero-inner">
 
-                <div class="hero-actions">
-                    <a href="#products" class="btn-main">View Products</a>
-                    <a href="Corporate/Contact us/Contact.html" class="btn-secondary">Contact Us</a>
-                </div>
-
-                <p class="hero-promise">Premium Quality Best in Performance</p>
-
+        <div class="hero-brand-lockup">
+            <div class="hero-brand">
+                <img
+                    src="Images/Logo.svg"
+                    alt="Arthkiran Electrical Products logo"
+                >
             </div>
 
-        </section>
+            <div class="hero-brand-copy">
+                <h1>ARTHKIRAN<sup>™</sup></h1>
+                <p class="hero-product-name">Electrical Products</p>
+                <p class="hero-tagline">Glow with Growth</p>
+            </div>
+        </div>
+
+        <div class="hero-actions">
+            <a href="#products" class="btn-main">View Products</a>
+            <a href="Corporate/Contact us/Contact.html" class="btn-secondary">Contact Us</a>
+        </div>
+
+        <p class="hero-promise">Premium Quality Best in Performance</p>
+
+    </div>
+
+</section>
+
 
         <!-- WHY CHOOSE US: BENEFITS LEFT, ONE IMAGE RIGHT -->
         <section class="why-choose-section" id="why-choose-us">
