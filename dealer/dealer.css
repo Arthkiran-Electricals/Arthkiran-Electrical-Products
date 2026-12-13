@@ -607,3 +607,142 @@
     }
 
 }
+
+/* =========================================
+   ARTHKIRAN FIXED GLASS NAVIGATION
+========================================= */
+
+.hero-navigation {
+    position: fixed;
+    top: 20px;
+    right: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: clamp(12px, 2.1vw, 32px);
+
+    min-height: 60px;
+    padding: 8px 28px;
+
+    border: 1px solid rgba(226, 200, 137, .78);
+    border-right: 0;
+    border-radius: 18px 0 0 18px;
+
+    background: rgba(94, 66, 48, .24);
+
+    box-shadow:
+        0 0 18px rgba(226, 200, 137, .16),
+        inset 0 0 18px rgba(255,255,255,.06);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Navigation links */
+
+.hero-navigation a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 40px;
+    padding: 8px 12px;
+
+    color: #fff;
+
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: clamp(13px, 1.05vw, 17px);
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    transition:
+        color .2s ease,
+        background .2s ease,
+        box-shadow .2s ease;
+}
+
+.hero-navigation a:hover {
+    color: #f5d78e;
+}
+
+/* Dealer button */
+
+.hero-navigation .hero-dealer-link {
+    padding: 10px 22px;
+
+    color: #f5d78e;
+
+    border: 1px solid rgba(226, 200, 137, .78);
+    border-radius: 28px;
+
+    background: rgba(201, 164, 92, .12);
+
+    box-shadow: 0 0 14px rgba(226, 200, 137, .18);
+}
+
+.hero-navigation .hero-dealer-link:hover {
+    color: #321b12;
+    background: #e2c889;
+
+    box-shadow: 0 0 20px rgba(226, 200, 137, .5);
+}
+
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+@media (max-width: 700px) {
+
+    .hero-navigation {
+        top: 14px;
+        right: 14px;
+        left: 14px;
+
+        min-height: 48px;
+
+        gap: 4px;
+        padding: 5px 7px;
+
+        border: 1px solid rgba(226, 200, 137, .72);
+        border-radius: 28px;
+
+        background: rgba(65, 43, 31, .65);
+    }
+
+    .hero-navigation a {
+        min-height: 34px;
+        padding: 6px 8px;
+
+        font-size: clamp(10px, 2.7vw, 13px);
+    }
+
+    .hero-navigation .hero-dealer-link {
+        padding: 7px 10px;
+    }
+}
+
+
+/* Small mobile screens */
+
+@media (max-width: 390px) {
+
+    .hero-navigation {
+        gap: 1px;
+        padding-inline: 4px;
+    }
+
+    .hero-navigation a {
+        padding-inline: 5px;
+        font-size: 10px;
+    }
+
+    .hero-navigation .hero-dealer-link {
+        padding-inline: 7px;
+    }
+
+}
