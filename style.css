@@ -3806,7 +3806,7 @@ button:focus-visible {
 
 @media (max-width: 700px) {
     .hero-modern {
-        background-image: url("Images/Hero.jpeg");
+        background-image: url("Images/Hero.svg");
         background-position: center;
         min-height: 100vh;
     }
