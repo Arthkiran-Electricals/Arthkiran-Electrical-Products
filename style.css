@@ -3791,14 +3791,6 @@ button:focus-visible {
 }
 /* RESPONSIVE HERO BANNER FIX */
 
-.hero-modern {
-    position: relative;
-    height: clamp(560px, 43vw, 700px);
-    min-height: 0;
-    overflow: hidden;
-    background: none !important;
-}
-
 .hero-background {
     position: absolute;
     inset: 0;
@@ -3880,3 +3872,21 @@ button:focus-visible {
     z-index: 5;
 }
 
+/* FINAL HERO IMAGE FIX */
+
+.hero-modern {
+    background-image: url("/Images/Hero-banner.svg") !important;
+    background-repeat: no-repeat !important;
+    background-position: center center !important;
+    background-size: 100% 100% !important;
+}
+
+@media screen and (max-width: 700px) {
+    .hero-modern {
+        background-image: url("/Images/Hero.svg") !important;
+        background-repeat: no-repeat !important;
+        background-position: center center !important;
+        background-size: cover !important;
+        min-height: 100svh !important;
+    }
+}
