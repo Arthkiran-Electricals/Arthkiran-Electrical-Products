@@ -898,13 +898,6 @@ ol {
     justify-content: flex-start;
 
     overflow: hidden;
-
-    background:
-        url("Images/Hero-banner.svg")
-        center center /
-        100% 100%
-        no-repeat;
-
     color: var(--white);
 }
 
@@ -2970,7 +2963,6 @@ button:focus-visible {
     width: 100%;
     aspect-ratio: 1741 / 699;
     min-height: 700px;
-    background-image: url("Images/Hero-banner.svg");
     background-position: center center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -3477,7 +3469,6 @@ button:focus-visible {
     display: flex;
     align-items: center;
     overflow: hidden;
-    background-image: url("Images/Hero-banner.svg");
     background-position: center center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
